@@ -2,15 +2,19 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (today)
 - [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (2 weeks ago)
 - [EoinFarrell/phototagger](https://github.com/EoinFarrell/phototagger) - Local single-user tool for correcting EXIF metadata on JPEG/HEIC photos before Immich import (2 months ago)
 - [EoinFarrell/cv.eoinfarrell.dev](https://github.com/EoinFarrell/cv.eoinfarrell.dev) -  (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.1.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.1.0), today) - Terraform provider for Kiosk Satellite tablet settings
 
 #### 🔨 My recent Pull Requests
 
+- [fix: allow hidden settings, block fleet.* instead](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/2) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (today)
+- [feat: kiosksatellite_settings resource (v0.1)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/1) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (today)
 - [Speed up shell startup](https://github.com/EoinFarrell/dotfiles/pull/32) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 month ago)
 - [Let copylast copy the last N commands or a single ~K command](https://github.com/EoinFarrell/dotfiles/pull/31) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 month ago)
 - [Add modern-web-guidance skill repo](https://github.com/EoinFarrell/dotfiles/pull/27) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 month ago)
@@ -19,8 +23,6 @@
 - [ansible: clear provision deprecation warnings (#22)](https://github.com/EoinFarrell/dotfiles/pull/23) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (2 months ago)
 - [Fix Linux updateMachine/shell-startup breakages](https://github.com/EoinFarrell/dotfiles/pull/21) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (2 months ago)
 - [Phase 3 follow-ups: real-world fixes found via live testing](https://github.com/EoinFarrell/dotfiles/pull/20) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (3 months ago)
-- [Phase 3: single provision.yaml entry point, shared symlink engine](https://github.com/EoinFarrell/dotfiles/pull/18) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (3 months ago)
-- [Update machine command](https://github.com/EoinFarrell/dotfiles/pull/16) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (3 months ago)
 
 #### ⭐ Recent Stars
 
