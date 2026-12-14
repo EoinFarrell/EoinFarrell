@@ -9,7 +9,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 3 days ago) - Terraform provider for Kiosk Satellite tablet settings
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 4 days ago) - Terraform provider for Kiosk Satellite tablet settings
 
 #### 🔨 My recent Pull Requests
 
