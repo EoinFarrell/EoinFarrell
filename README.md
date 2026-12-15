@@ -3,13 +3,13 @@
 #### 👷 Check out what I'm currently working on
 
 - [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (1 week ago)
-- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (4 weeks ago)
+- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (1 month ago)
 - [EoinFarrell/phototagger](https://github.com/EoinFarrell/phototagger) - Local single-user tool for correcting EXIF metadata on JPEG/HEIC photos before Immich import (2 months ago)
 - [EoinFarrell/cv.eoinfarrell.dev](https://github.com/EoinFarrell/cv.eoinfarrell.dev) -  (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 4 days ago) - Terraform provider for Kiosk Satellite tablet settings
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 5 days ago) - Terraform provider for Kiosk Satellite tablet settings
 
 #### 🔨 My recent Pull Requests
 
