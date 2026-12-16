@@ -2,17 +2,19 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (1 day ago)
 - [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (1 week ago)
-- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (1 month ago)
 - [EoinFarrell/phototagger](https://github.com/EoinFarrell/phototagger) - Local single-user tool for correcting EXIF metadata on JPEG/HEIC photos before Immich import (2 months ago)
 - [EoinFarrell/cv.eoinfarrell.dev](https://github.com/EoinFarrell/cv.eoinfarrell.dev) -  (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 5 days ago) - Terraform provider for Kiosk Satellite tablet settings
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 6 days ago) - Terraform provider for Kiosk Satellite tablet settings
 
 #### 🔨 My recent Pull Requests
 
+- [fix(skills): rebase domain-modeling and ui-ux-pro-max overlays on upstream](https://github.com/EoinFarrell/dotfiles/pull/35) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 day ago)
+- [fix(deps): update vulnerable dependencies and stop stale jars shipping in the release](https://github.com/AutoMQ/automq/pull/3830) on [AutoMQ/automq](https://github.com/AutoMQ/automq) (1 day ago)
 - [chore(renovate): commit Go module updates as fix(deps)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/26) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
 - [fix(deps): update x/crypto, x/net and grpc for security advisories](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/19) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
 - [feat: support HTTPS tablets with public_certificate and ca_certificate](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/18) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
@@ -21,8 +23,6 @@
 - [ci: release through a release-please PR](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/12) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
 - [docs: registry docs for newcomers; repo upkeep](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/11) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
 - [fix: allow hidden settings, block fleet.* instead](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/2) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
-- [feat: kiosksatellite_settings resource (v0.1)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/1) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (1 week ago)
-- [Speed up shell startup](https://github.com/EoinFarrell/dotfiles/pull/32) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 month ago)
 
 #### ⭐ Recent Stars
 
