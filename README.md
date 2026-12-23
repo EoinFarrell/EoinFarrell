@@ -13,6 +13,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix(updateMachine): re-check the brew glibc locale link after brew upgrades](https://github.com/EoinFarrell/dotfiles/pull/37) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (today)
+- [feat(skills): link personal skills from EoinFarrell/skills alongside upstream ones (Agents #26)](https://github.com/EoinFarrell/dotfiles/pull/36) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (today)
 - [fix(skills): rebase domain-modeling and ui-ux-pro-max overlays on upstream](https://github.com/EoinFarrell/dotfiles/pull/35) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 week ago)
 - [fix(deps): update vulnerable dependencies and stop stale jars shipping in the release](https://github.com/AutoMQ/automq/pull/3830) on [AutoMQ/automq](https://github.com/AutoMQ/automq) (1 week ago)
 - [chore(renovate): commit Go module updates as fix(deps)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/26) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
@@ -21,8 +23,6 @@
 - [ci: publish releases only after the binaries are uploaded](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/17) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
 - [ci: pin actions to SHAs, signing key in a release environment, SECURITY.md](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/13) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
 - [ci: release through a release-please PR](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/12) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [docs: registry docs for newcomers; repo upkeep](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/11) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [fix: allow hidden settings, block fleet.* instead](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/2) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
