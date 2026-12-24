@@ -2,19 +2,19 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (1 week ago)
+- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (1 day ago)
 - [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (2 weeks ago)
 - [EoinFarrell/phototagger](https://github.com/EoinFarrell/phototagger) - Local single-user tool for correcting EXIF metadata on JPEG/HEIC photos before Immich import (2 months ago)
 - [EoinFarrell/cv.eoinfarrell.dev](https://github.com/EoinFarrell/cv.eoinfarrell.dev) -  (3 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 1 week ago) - Terraform provider for Kiosk Satellite tablet settings
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 2 weeks ago) - Terraform provider for Kiosk Satellite tablet settings
 
 #### 🔨 My recent Pull Requests
 
-- [fix(updateMachine): re-check the brew glibc locale link after brew upgrades](https://github.com/EoinFarrell/dotfiles/pull/37) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (today)
-- [feat(skills): link personal skills from EoinFarrell/skills alongside upstream ones (Agents #26)](https://github.com/EoinFarrell/dotfiles/pull/36) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (today)
+- [fix(updateMachine): re-check the brew glibc locale link after brew upgrades](https://github.com/EoinFarrell/dotfiles/pull/37) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 day ago)
+- [feat(skills): link personal skills from EoinFarrell/skills alongside upstream ones (Agents #26)](https://github.com/EoinFarrell/dotfiles/pull/36) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 day ago)
 - [fix(skills): rebase domain-modeling and ui-ux-pro-max overlays on upstream](https://github.com/EoinFarrell/dotfiles/pull/35) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 week ago)
 - [fix(deps): update vulnerable dependencies and stop stale jars shipping in the release](https://github.com/AutoMQ/automq/pull/3830) on [AutoMQ/automq](https://github.com/AutoMQ/automq) (1 week ago)
 - [chore(renovate): commit Go module updates as fix(deps)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/26) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
