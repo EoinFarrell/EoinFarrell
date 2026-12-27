@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (2 days ago)
-- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (2 weeks ago)
+- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (3 days ago)
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (3 weeks ago)
 - [EoinFarrell/phototagger](https://github.com/EoinFarrell/phototagger) - Local single-user tool for correcting EXIF metadata on JPEG/HEIC photos before Immich import (2 months ago)
 - [EoinFarrell/cv.eoinfarrell.dev](https://github.com/EoinFarrell/cv.eoinfarrell.dev) -  (3 months ago)
 
@@ -13,16 +13,16 @@
 
 #### 🔨 My recent Pull Requests
 
-- [fix(updateMachine): re-check the brew glibc locale link after brew upgrades](https://github.com/EoinFarrell/dotfiles/pull/37) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (3 days ago)
-- [feat(skills): link personal skills from EoinFarrell/skills alongside upstream ones (Agents #26)](https://github.com/EoinFarrell/dotfiles/pull/36) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (3 days ago)
+- [fix(updateMachine): re-check the brew glibc locale link after brew upgrades](https://github.com/EoinFarrell/dotfiles/pull/37) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (4 days ago)
+- [feat(skills): link personal skills from EoinFarrell/skills alongside upstream ones (Agents #26)](https://github.com/EoinFarrell/dotfiles/pull/36) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (4 days ago)
 - [fix(skills): rebase domain-modeling and ui-ux-pro-max overlays on upstream](https://github.com/EoinFarrell/dotfiles/pull/35) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 week ago)
 - [fix(deps): update vulnerable dependencies and stop stale jars shipping in the release](https://github.com/AutoMQ/automq/pull/3830) on [AutoMQ/automq](https://github.com/AutoMQ/automq) (1 week ago)
-- [chore(renovate): commit Go module updates as fix(deps)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/26) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [fix(deps): update x/crypto, x/net and grpc for security advisories](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/19) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [feat: support HTTPS tablets with public_certificate and ca_certificate](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/18) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [ci: publish releases only after the binaries are uploaded](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/17) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [ci: pin actions to SHAs, signing key in a release environment, SECURITY.md](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/13) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
-- [ci: release through a release-please PR](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/12) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (2 weeks ago)
+- [chore(renovate): commit Go module updates as fix(deps)](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/26) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (3 weeks ago)
+- [fix(deps): update x/crypto, x/net and grpc for security advisories](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/19) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (3 weeks ago)
+- [feat: support HTTPS tablets with public_certificate and ca_certificate](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/18) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (3 weeks ago)
+- [ci: publish releases only after the binaries are uploaded](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/17) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (3 weeks ago)
+- [ci: pin actions to SHAs, signing key in a release environment, SECURITY.md](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/13) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (3 weeks ago)
+- [ci: release through a release-please PR](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/pull/12) on [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) (3 weeks ago)
 
 #### ⭐ Recent Stars
 
