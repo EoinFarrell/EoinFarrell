@@ -26,11 +26,11 @@
 
 #### ⭐ Recent Stars
 
+- [introhaterapp/IntroHater](https://github.com/introhaterapp/IntroHater) - Skip database and API for TV intros and credits — 350k segments across 100k episodes and 5,500 shows; 88k API calls served to third-party integrators. (today)
 - [pullboard-dev/pullboard](https://github.com/pullboard-dev/pullboard) - A work board for coding agents. Build, independent review, runner tests. Only proven work reaches main. (2 months ago)
 - [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) - Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem (2 months ago)
 - [eddymoulton/jellyfin-plugin-oidc](https://github.com/eddymoulton/jellyfin-plugin-oidc) - This plugin allows users to sign in through an SSO provider (such as Google, Microsoft, or your own provider). This enables one-click signin. (5 months ago)
 - [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (10 months ago)
-- [moghtech/komodo](https://github.com/moghtech/komodo) - 🦎 a tool to build and deploy software on many servers 🦎 (1 year ago)
 
 #### 💬 Feedback
 
