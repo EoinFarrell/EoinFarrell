@@ -2,19 +2,19 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [EoinFarrell/eoinfarrell.dev](https://github.com/EoinFarrell/eoinfarrell.dev) -  (2 days ago)
-- [EoinFarrell/EoinFarrell.github.io](https://github.com/EoinFarrell/EoinFarrell.github.io) -  (2 days ago)
-- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (6 days ago)
+- [EoinFarrell/eoinfarrell.dev](https://github.com/EoinFarrell/eoinfarrell.dev) -  (3 days ago)
+- [EoinFarrell/EoinFarrell.github.io](https://github.com/EoinFarrell/EoinFarrell.github.io) -  (3 days ago)
+- [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) -  (1 week ago)
 - [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) - Terraform provider for Kiosk Satellite tablet settings (3 weeks ago)
 - [EoinFarrell/phototagger](https://github.com/EoinFarrell/phototagger) - Local single-user tool for correcting EXIF metadata on JPEG/HEIC photos before Immich import (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 2 weeks ago) - Terraform provider for Kiosk Satellite tablet settings
+- [EoinFarrell/terraform-provider-kiosksatellite](https://github.com/EoinFarrell/terraform-provider-kiosksatellite) ([v0.2.0](https://github.com/EoinFarrell/terraform-provider-kiosksatellite/releases/tag/v0.2.0), 3 weeks ago) - Terraform provider for Kiosk Satellite tablet settings
 
 #### 🔨 My recent Pull Requests
 
-- [Add unlinked privacy and terms pages for Enable Banking registration](https://github.com/EoinFarrell/eoinfarrell.dev/pull/30) on [EoinFarrell/eoinfarrell.dev](https://github.com/EoinFarrell/eoinfarrell.dev) (2 days ago)
+- [Add unlinked privacy and terms pages for Enable Banking registration](https://github.com/EoinFarrell/eoinfarrell.dev/pull/30) on [EoinFarrell/eoinfarrell.dev](https://github.com/EoinFarrell/eoinfarrell.dev) (3 days ago)
 - [fix(updateMachine): re-check the brew glibc locale link after brew upgrades](https://github.com/EoinFarrell/dotfiles/pull/37) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 week ago)
 - [feat(skills): link personal skills from EoinFarrell/skills alongside upstream ones (Agents #26)](https://github.com/EoinFarrell/dotfiles/pull/36) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (1 week ago)
 - [fix(skills): rebase domain-modeling and ui-ux-pro-max overlays on upstream](https://github.com/EoinFarrell/dotfiles/pull/35) on [EoinFarrell/dotfiles](https://github.com/EoinFarrell/dotfiles) (2 weeks ago)
@@ -27,7 +27,7 @@
 
 #### ⭐ Recent Stars
 
-- [introhaterapp/IntroHater](https://github.com/introhaterapp/IntroHater) - Skip database and API for TV intros and credits: 580k&#43; segments across 182k&#43; episodes and 9,700&#43; shows; 770k&#43; skips served. (2 days ago)
+- [introhaterapp/IntroHater](https://github.com/introhaterapp/IntroHater) - Skip database and API for TV intros and credits: 580k&#43; segments across 182k&#43; episodes and 9,700&#43; shows; 770k&#43; skips served. (3 days ago)
 - [pullboard-dev/pullboard](https://github.com/pullboard-dev/pullboard) - A work board for coding agents. Build, independent review, runner tests. Only proven work reaches main. (2 months ago)
 - [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md) - Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem (2 months ago)
 - [eddymoulton/jellyfin-plugin-oidc](https://github.com/eddymoulton/jellyfin-plugin-oidc) - This plugin allows users to sign in through an SSO provider (such as Google, Microsoft, or your own provider). This enables one-click signin. (5 months ago)
